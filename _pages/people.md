@@ -90,5 +90,4 @@ permalink: /people/
    Bachelor of Science, Data Science and AI,  College of Computing and Data Science, NTU <br>
     </div>
     
-</section>
 
